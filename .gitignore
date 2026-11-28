@@ -74,3 +74,17 @@ site/internal/
 __pycache__/
 *.pyc
 .worktrees/
+
+# Internal-only site payloads live in the private repo (trading_env/dgv_resources).
+# Never commit them here, even if a legacy job writes them into data/.
+data/bars_etf_logs.json
+data/equity_vol_logs.json
+data/jup_gear_chart.json
+data/jup_model_logs.json
+data/jup_performance_fee.json
+data/refresh_status.json
+data/rv_live_signal.json
+data/rv_paper_logs.json
+data/swaption_status.json
+data/tip_tlt_model.json
+data/tips_fedinvest_status.json

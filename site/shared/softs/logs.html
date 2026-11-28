@@ -52,7 +52,7 @@
 <main>
   <div class="card">
     <h1>Softs hourly diagnostics</h1>
-    <p class="muted">Hourly persisted BID/ASK coverage and the daily GH3 fit produced from the final valid observations for Cocoa, Cotton, Coffee and Sugar.</p>
+    <p class="muted">Hourly persisted BID/ASK coverage and the daily model fit produced from the final valid observations for Cocoa, Cotton, Coffee and Sugar.</p>
     <p><a href="../index.html">Inflation markets</a></p>
     <div id="notice" class="notice" hidden></div>
     <p id="error" class="error"></p>
@@ -74,12 +74,12 @@
 
   <section class="card">
     <h2>Hourly BID/ASK coverage</h2>
-    <p class="muted">Counts are from persisted hourly Parquet rows. “Final” marks hours containing quotes selected by the current GH3 latest-per-strike logic; it is not a separate hourly GH3 refit.</p>
+    <p class="muted">Counts are from persisted hourly Parquet rows. “Final” marks hours containing quotes selected by the current model's latest-per-strike logic; it is not a separate hourly model refit.</p>
     <div id="hourly-tables"></div>
   </section>
 
   <section class="card">
-    <h2>GH3 fit diagnostics</h2>
+    <h2>Model fit diagnostics</h2>
     <div id="fit-cards" class="fit-grid"></div>
   </section>
 </main>
@@ -138,7 +138,7 @@
   }
   function renderFits() {
     const root = byId('fit-cards'); root.replaceChildren(); sessionRows().forEach(session => (session.fits || []).forEach(fit => { const card = document.createElement('article'); card.className = 'fit'; const heading = document.createElement('h3'); heading.textContent = `${session.symbol} ${text(fit.fut_prefix)} / ${text(fit.opt_prefix)}`; card.appendChild(heading); const dl = document.createElement('dl'); [['Status', fit.fit_status], ['DtE / DtT', `${text(fit.DtE)} / ${text(fit.DtT)}`], ['Forward', number(fit.fwd, 5)], ['OTM puts / calls', `${text(fit.OTM_puts)} / ${text(fit.OTM_calls)}`], ['MAD error', number(fit.mad_err, 6)], ['b / g / h', `${number(fit.b, 5)} / ${number(fit.g, 5)} / ${number(fit.h, 5)}`], ['Medcouple', number(fit.medcouple, 5)], ['Skew / kurtosis', `${number(fit.skew, 5)} / ${number(fit.kurt, 5)}`], ['Fitted UTC', fit.fit_datetime_utc]].forEach(([label, value]) => { const dt = document.createElement('dt'); dt.textContent = label; const dd = document.createElement('dd'); dd.textContent = text(value); dl.append(dt, dd); }); card.appendChild(dl); root.appendChild(card); }));
-    if (!root.children.length) { const p = document.createElement('p'); p.className = 'muted'; p.textContent = 'No GH3 fit rows have been published for this date.'; root.appendChild(p); }
+    if (!root.children.length) { const p = document.createElement('p'); p.className = 'muted'; p.textContent = 'No model fit rows have been published for this date.'; root.appendChild(p); }
   }
   function render() { renderSurfaces(); renderSummary(); renderHourly(); renderFits(); setMeta(); }
   function initialise() {
