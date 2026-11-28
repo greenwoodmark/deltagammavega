@@ -1,6 +1,6 @@
 {
   "schema_version": "softs_fit_diagnostics_v1",
-  "generated_at_utc": "2026-11-28T08:01:15.151760Z",
+  "generated_at_utc": "2026-11-28T21:10:15.290746Z",
   "data_start_date": "2026-10-30",
   "data_end_date": "2026-11-27",
   "symbols": [
@@ -47899,7 +47899,7 @@
     }
   ],
   "limitations": [
-    "Hourly rows describe persisted BID/ASK coverage, not separate hourly GH3 refits.",
+    "Hourly rows describe persisted BID/ASK coverage, not separate hourly model refits.",
     "Request-level IBKR failures are not persisted by the current harvester and cannot be attributed from Parquet alone."
   ],
   "freshness": {
