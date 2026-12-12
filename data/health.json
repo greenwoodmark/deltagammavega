@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-11T09:01:15+00:00",
-  "latest_model_date": "2026-12-10",
+  "generated_at_utc": "2026-12-12T05:06:41+00:00",
+  "latest_model_date": "2026-12-11",
   "status": "shadow_posterior",
   "model_version": "uscpi_six_driver_v1",
   "uncertainty_status": "available",
