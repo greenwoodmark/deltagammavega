@@ -1,0 +1,13 @@
+as_of_date,reference_month,projected_index,implied_zc_rate,node_status,fit_status,curve_kind,observation_count,model_version,matrix_version,base_month,base_cpi,training_cutoff,source_trade_count,node_trade_count
+2026-12-21,2026-12-01,335.0453691481037,0.033918325797872351,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-01-01,336.87857625420224,0.035746363601767861,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-02-01,338.13548082259615,0.034733787727698973,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-03-01,339.10319678280092,0.026922612928022005,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-04-01,339.91532979029245,0.020705452496223797,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-05-01,340.62362772720815,0.016413757716444932,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-06-01,341.41918942878556,0.022360068000148337,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-07-01,342.28111459166718,0.025045414118637366,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-08-01,342.76103059689848,0.023228343772459414,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
+2026-12-21,2027-09-01,342.93415061958302,0.017789964443470696,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,1
+2026-12-21,2027-10-01,342.85587055160187,0.01583613734545497,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,1
+2026-12-21,2027-11-01,342.5682240329628,0.019426925464119726,shadow_posterior,rank_deficient,shadow_posterior,1,uscpi_six_driver_v1,uscpi_monthly_bucket_matrix_v2,2026-11-01,336.04000000000002,2026-12-21,1,0
