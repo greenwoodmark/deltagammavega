@@ -1,17 +1,17 @@
 {
   "schema_version": "uscpi_public_release_manifest_v1",
-  "release_id": "2026-12-24-82e55930abca76dd",
-  "generated_at_utc": "2026-12-25T05:06:48+00:00",
-  "latest_model_date": "2026-12-24",
+  "release_id": "2026-12-28-9f8884e9f9a6ceeb",
+  "generated_at_utc": "2026-12-29T05:06:46+00:00",
+  "latest_model_date": "2026-12-28",
   "model_version": "uscpi_six_driver_v1",
   "curve_kind": "shadow_posterior",
   "pca_schema_version": "cpurnsa_pca_diagnostics_v2",
-  "snapshot_count": 133,
+  "snapshot_count": 134,
   "files": [
     {
       "path": "cpurnsa_pca_diagnostics.json",
-      "sha256": "744f8379a2ac22930a861eaedbc3165b40eeea7463f887490157779d345ca424",
-      "size_bytes": 12733,
+      "sha256": "83ab80b9fddb008dcdac93e40a2cb8bace06729e676cd9d2997dd91f0ad5909b",
+      "size_bytes": 12658,
       "content_type": "application/json"
     },
     {
@@ -810,6 +810,12 @@
       "path": "snapshots/2026-12-24.csv",
       "sha256": "055885144e0eb7ca97a60d5866e3c365df6864df3ea745795d71a5cb6681b704",
       "size_bytes": 2718,
+      "content_type": "text/csv"
+    },
+    {
+      "path": "snapshots/2026-12-28.csv",
+      "sha256": "78db94c7c58d62407ea926ca592471c81a0cd5b87466b1e31e22b9df8e8bdfdf",
+      "size_bytes": 2719,
       "content_type": "text/csv"
     }
   ],
