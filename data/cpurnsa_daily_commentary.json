@@ -1,8 +1,8 @@
 {
   "schema_version": "cpurnsa_daily_commentary_v1",
   "trade_count_definition": "Accepted fit-observation endpoint-support counts. Exact reference CPI trades count once at their endpoint; interpolated trades count once at both final endpoint nodes. The known base CPI node is excluded.",
-  "generated_at_utc": "2026-12-30T23:37:56+00:00",
-  "latest_model_date": "2026-12-29",
+  "generated_at_utc": "2026-12-31T05:07:16+00:00",
+  "latest_model_date": "2026-12-30",
   "entries": {
     "2026-03-18": {
       "trace_id": "2026-03-18",
@@ -12351,6 +12351,69 @@
       "unchanged_nodes": 4,
       "source_trade_count_delta": -5,
       "summary": "The curve moved lower versus 2026-12-28. The move was within its usual historical range; 3 nodes rose and 5 fell; the largest absolute move was 0.39 bp at 2027-11-01."
+    },
+    "2026-12-30": {
+      "trace_id": "2026-12-30",
+      "model_date": "2026-12-30",
+      "curve_kind": "shadow_posterior",
+      "fit_status": "rank_deficient",
+      "source_trade_count": 2,
+      "trade_count": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "comparison_status": "available",
+      "prior_model_date": "2026-12-29",
+      "reference_month": [
+        "2026-12-01",
+        "2027-01-01",
+        "2027-02-01",
+        "2027-03-01",
+        "2027-04-01",
+        "2027-05-01",
+        "2027-06-01",
+        "2027-07-01",
+        "2027-08-01",
+        "2027-09-01",
+        "2027-10-01",
+        "2027-11-01"
+      ],
+      "move_bp": [
+        -0.4731180658912315,
+        -0.022856098214063536,
+        0.11133849151967468,
+        0.08676358648873617,
+        -0.08852162730610402,
+        -0.362204512815989,
+        -0.10745361445740897,
+        0.5499679446918648,
+        0.5732479424058745,
+        0.09093605831234086,
+        -0.7994853050075079,
+        -2.0413520547446495
+      ],
+      "max_abs_move_bp": 2.0413520547446495,
+      "max_abs_move_reference_month": "2027-11-01",
+      "uncertainty_sd_bp": 14.165435766898154,
+      "uncertainty_ratio": 0.14410796027291226,
+      "uncertainty_status": "available",
+      "uncertainty_alignment": "node_position",
+      "magnitude_class": "within_historical_range",
+      "up_nodes": 5,
+      "down_nodes": 7,
+      "unchanged_nodes": 0,
+      "source_trade_count_delta": 1,
+      "summary": "The curve moved lower versus 2026-12-29. The move was within its usual historical range; 5 nodes rose and 7 fell; the largest absolute move was 2.04 bp at 2027-11-01."
     }
   }
 }
